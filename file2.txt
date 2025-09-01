@@ -12,3 +12,4 @@ added data inisde file2
 >>>>>>> 5a4e5ec (added new data inisde file2)
 >>>>>>> e5a3cf7 (added file2.txt to the feature2 branch)
 new data inisde file2 after creating the branch 2
+new data inisde file2 after creating the branch 2 and adding data inisde data2
