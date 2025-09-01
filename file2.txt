@@ -1,0 +1,13 @@
+new code in file2 
+new value inside file2
+new update inside the feature2 branch
+value1 inisde file2
+<<<<<<< HEAD
+added data inisde file2
+=======
+<<<<<<< HEAD
+new data inside file2.tx
+=======
+added data inisde file2
+>>>>>>> 5a4e5ec (added new data inisde file2)
+>>>>>>> e5a3cf7 (added file2.txt to the feature2 branch)
